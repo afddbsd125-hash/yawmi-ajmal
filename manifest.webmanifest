@@ -1,0 +1,11 @@
+{
+  "name": "يومي أجمل",
+  "short_name": "يومي أجمل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffafc",
+  "theme_color": "#f5a8c5",
+  "description": "منظّم يومي وأسبوعي وشهري بألوان مبهجة"
+}
